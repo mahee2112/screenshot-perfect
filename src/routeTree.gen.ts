@@ -10,33 +10,448 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as CandidateRouteImport } from './routes/candidate'
+import { Route as CompanyRouteImport } from './routes/company'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminApplicationsRouteImport } from './routes/admin.applications'
+import { Route as AdminCandidatesRouteImport } from './routes/admin.candidates'
+import { Route as AdminCompaniesRouteImport } from './routes/admin.companies'
+import { Route as AdminJobsRouteImport } from './routes/admin.jobs'
+import { Route as AdminReportsRouteImport } from './routes/admin.reports'
+import { Route as CandidateIndexRouteImport } from './routes/candidate.index'
+import { Route as CandidateApplicationsRouteImport } from './routes/candidate.applications'
+import { Route as CandidateInvitationsRouteImport } from './routes/candidate.invitations'
+import { Route as CandidateJobsRouteImport } from './routes/candidate.jobs'
+import { Route as CandidateNearbyJobsRouteImport } from './routes/candidate.nearby-jobs'
+import { Route as CandidateNotificationsRouteImport } from './routes/candidate.notifications'
+import { Route as CandidateProfileRouteImport } from './routes/candidate.profile'
+import { Route as CandidateResumeRouteImport } from './routes/candidate.resume'
+import { Route as CandidateSavedJobsRouteImport } from './routes/candidate.saved-jobs'
+import { Route as CandidateLoginRouteImport } from './routes/candidate_.login'
+import { Route as CandidateRegisterRouteImport } from './routes/candidate_.register'
+import { Route as CompanyIndexRouteImport } from './routes/company.index'
+import { Route as CompanyApplicationsRouteImport } from './routes/company.applications'
+import { Route as CompanyCandidateDetailsRouteImport } from './routes/company.candidate-details'
+import { Route as CompanyCandidatesRouteImport } from './routes/company.candidates'
+import { Route as CompanyInvitationsRouteImport } from './routes/company.invitations'
+import { Route as CompanyJobsRouteImport } from './routes/company.jobs'
+import { Route as CompanyNotificationsRouteImport } from './routes/company.notifications'
+import { Route as CompanyPostJobRouteImport } from './routes/company.post-job'
+import { Route as CompanyProfileRouteImport } from './routes/company.profile'
+import { Route as CompanyShortlistedRouteImport } from './routes/company.shortlisted'
+import { Route as CompanyLoginRouteImport } from './routes/company_.login'
+import { Route as CompanyRegisterRouteImport } from './routes/company_.register'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CandidateRoute = CandidateRouteImport.update({
+  id: '/candidate',
+  path: '/candidate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyRoute = CompanyRouteImport.update({
+  id: '/company',
+  path: '/company',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminApplicationsRoute = AdminApplicationsRouteImport.update({
+  id: '/applications',
+  path: '/applications',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminCandidatesRoute = AdminCandidatesRouteImport.update({
+  id: '/candidates',
+  path: '/candidates',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminCompaniesRoute = AdminCompaniesRouteImport.update({
+  id: '/companies',
+  path: '/companies',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminJobsRoute = AdminJobsRouteImport.update({
+  id: '/jobs',
+  path: '/jobs',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => AdminRoute,
+} as any)
+const CandidateIndexRoute = CandidateIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateApplicationsRoute = CandidateApplicationsRouteImport.update({
+  id: '/applications',
+  path: '/applications',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateInvitationsRoute = CandidateInvitationsRouteImport.update({
+  id: '/invitations',
+  path: '/invitations',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateJobsRoute = CandidateJobsRouteImport.update({
+  id: '/jobs',
+  path: '/jobs',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateNearbyJobsRoute = CandidateNearbyJobsRouteImport.update({
+  id: '/nearby-jobs',
+  path: '/nearby-jobs',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateNotificationsRoute = CandidateNotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateProfileRoute = CandidateProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateResumeRoute = CandidateResumeRouteImport.update({
+  id: '/resume',
+  path: '/resume',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateSavedJobsRoute = CandidateSavedJobsRouteImport.update({
+  id: '/saved-jobs',
+  path: '/saved-jobs',
+  getParentRoute: () => CandidateRoute,
+} as any)
+const CandidateLoginRoute = CandidateLoginRouteImport.update({
+  id: '/candidate_/login',
+  path: '/candidate/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CandidateRegisterRoute = CandidateRegisterRouteImport.update({
+  id: '/candidate_/register',
+  path: '/candidate/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyIndexRoute = CompanyIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyApplicationsRoute = CompanyApplicationsRouteImport.update({
+  id: '/applications',
+  path: '/applications',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyCandidateDetailsRoute = CompanyCandidateDetailsRouteImport.update({
+  id: '/candidate-details',
+  path: '/candidate-details',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyCandidatesRoute = CompanyCandidatesRouteImport.update({
+  id: '/candidates',
+  path: '/candidates',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyInvitationsRoute = CompanyInvitationsRouteImport.update({
+  id: '/invitations',
+  path: '/invitations',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyJobsRoute = CompanyJobsRouteImport.update({
+  id: '/jobs',
+  path: '/jobs',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyNotificationsRoute = CompanyNotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyPostJobRoute = CompanyPostJobRouteImport.update({
+  id: '/post-job',
+  path: '/post-job',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyProfileRoute = CompanyProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyShortlistedRoute = CompanyShortlistedRouteImport.update({
+  id: '/shortlisted',
+  path: '/shortlisted',
+  getParentRoute: () => CompanyRoute,
+} as any)
+const CompanyLoginRoute = CompanyLoginRouteImport.update({
+  id: '/company_/login',
+  path: '/company/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyRegisterRoute = CompanyRegisterRouteImport.update({
+  id: '/company_/register',
+  path: '/company/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRouteWithChildren
+  '/candidate': typeof CandidateRouteWithChildren
+  '/company': typeof CompanyRouteWithChildren
+  '/how-it-works': typeof HowItWorksRoute
+  '/admin/applications': typeof AdminApplicationsRoute
+  '/admin/candidates': typeof AdminCandidatesRoute
+  '/admin/companies': typeof AdminCompaniesRoute
+  '/admin/jobs': typeof AdminJobsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/candidate/applications': typeof CandidateApplicationsRoute
+  '/candidate/invitations': typeof CandidateInvitationsRoute
+  '/candidate/jobs': typeof CandidateJobsRoute
+  '/candidate/nearby-jobs': typeof CandidateNearbyJobsRoute
+  '/candidate/notifications': typeof CandidateNotificationsRoute
+  '/candidate/profile': typeof CandidateProfileRoute
+  '/candidate/resume': typeof CandidateResumeRoute
+  '/candidate/saved-jobs': typeof CandidateSavedJobsRoute
+  '/candidate/login': typeof CandidateLoginRoute
+  '/candidate/register': typeof CandidateRegisterRoute
+  '/company/applications': typeof CompanyApplicationsRoute
+  '/company/candidate-details': typeof CompanyCandidateDetailsRoute
+  '/company/candidates': typeof CompanyCandidatesRoute
+  '/company/invitations': typeof CompanyInvitationsRoute
+  '/company/jobs': typeof CompanyJobsRoute
+  '/company/notifications': typeof CompanyNotificationsRoute
+  '/company/post-job': typeof CompanyPostJobRoute
+  '/company/profile': typeof CompanyProfileRoute
+  '/company/shortlisted': typeof CompanyShortlistedRoute
+  '/company/login': typeof CompanyLoginRoute
+  '/company/register': typeof CompanyRegisterRoute
+  '/admin/': typeof AdminIndexRoute
+  '/candidate/': typeof CandidateIndexRoute
+  '/company/': typeof CompanyIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/admin/applications': typeof AdminApplicationsRoute
+  '/admin/candidates': typeof AdminCandidatesRoute
+  '/admin/companies': typeof AdminCompaniesRoute
+  '/admin/jobs': typeof AdminJobsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/candidate/applications': typeof CandidateApplicationsRoute
+  '/candidate/invitations': typeof CandidateInvitationsRoute
+  '/candidate/jobs': typeof CandidateJobsRoute
+  '/candidate/nearby-jobs': typeof CandidateNearbyJobsRoute
+  '/candidate/notifications': typeof CandidateNotificationsRoute
+  '/candidate/profile': typeof CandidateProfileRoute
+  '/candidate/resume': typeof CandidateResumeRoute
+  '/candidate/saved-jobs': typeof CandidateSavedJobsRoute
+  '/candidate/login': typeof CandidateLoginRoute
+  '/candidate/register': typeof CandidateRegisterRoute
+  '/company/applications': typeof CompanyApplicationsRoute
+  '/company/candidate-details': typeof CompanyCandidateDetailsRoute
+  '/company/candidates': typeof CompanyCandidatesRoute
+  '/company/invitations': typeof CompanyInvitationsRoute
+  '/company/jobs': typeof CompanyJobsRoute
+  '/company/notifications': typeof CompanyNotificationsRoute
+  '/company/post-job': typeof CompanyPostJobRoute
+  '/company/profile': typeof CompanyProfileRoute
+  '/company/shortlisted': typeof CompanyShortlistedRoute
+  '/company/login': typeof CompanyLoginRoute
+  '/company/register': typeof CompanyRegisterRoute
+  '/admin': typeof AdminIndexRoute
+  '/candidate': typeof CandidateIndexRoute
+  '/company': typeof CompanyIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRouteWithChildren
+  '/candidate': typeof CandidateRouteWithChildren
+  '/company': typeof CompanyRouteWithChildren
+  '/how-it-works': typeof HowItWorksRoute
+  '/admin/applications': typeof AdminApplicationsRoute
+  '/admin/candidates': typeof AdminCandidatesRoute
+  '/admin/companies': typeof AdminCompaniesRoute
+  '/admin/jobs': typeof AdminJobsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/candidate/applications': typeof CandidateApplicationsRoute
+  '/candidate/invitations': typeof CandidateInvitationsRoute
+  '/candidate/jobs': typeof CandidateJobsRoute
+  '/candidate/nearby-jobs': typeof CandidateNearbyJobsRoute
+  '/candidate/notifications': typeof CandidateNotificationsRoute
+  '/candidate/profile': typeof CandidateProfileRoute
+  '/candidate/resume': typeof CandidateResumeRoute
+  '/candidate/saved-jobs': typeof CandidateSavedJobsRoute
+  '/candidate_/login': typeof CandidateLoginRoute
+  '/candidate_/register': typeof CandidateRegisterRoute
+  '/company/applications': typeof CompanyApplicationsRoute
+  '/company/candidate-details': typeof CompanyCandidateDetailsRoute
+  '/company/candidates': typeof CompanyCandidatesRoute
+  '/company/invitations': typeof CompanyInvitationsRoute
+  '/company/jobs': typeof CompanyJobsRoute
+  '/company/notifications': typeof CompanyNotificationsRoute
+  '/company/post-job': typeof CompanyPostJobRoute
+  '/company/profile': typeof CompanyProfileRoute
+  '/company/shortlisted': typeof CompanyShortlistedRoute
+  '/company_/login': typeof CompanyLoginRoute
+  '/company_/register': typeof CompanyRegisterRoute
+  '/admin/': typeof AdminIndexRoute
+  '/candidate/': typeof CandidateIndexRoute
+  '/company/': typeof CompanyIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/candidate'
+    | '/company'
+    | '/how-it-works'
+    | '/admin/applications'
+    | '/admin/candidates'
+    | '/admin/companies'
+    | '/admin/jobs'
+    | '/admin/reports'
+    | '/candidate/applications'
+    | '/candidate/invitations'
+    | '/candidate/jobs'
+    | '/candidate/nearby-jobs'
+    | '/candidate/notifications'
+    | '/candidate/profile'
+    | '/candidate/resume'
+    | '/candidate/saved-jobs'
+    | '/candidate/login'
+    | '/candidate/register'
+    | '/company/applications'
+    | '/company/candidate-details'
+    | '/company/candidates'
+    | '/company/invitations'
+    | '/company/jobs'
+    | '/company/notifications'
+    | '/company/post-job'
+    | '/company/profile'
+    | '/company/shortlisted'
+    | '/company/login'
+    | '/company/register'
+    | '/admin/'
+    | '/candidate/'
+    | '/company/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/how-it-works'
+    | '/admin/applications'
+    | '/admin/candidates'
+    | '/admin/companies'
+    | '/admin/jobs'
+    | '/admin/reports'
+    | '/candidate/applications'
+    | '/candidate/invitations'
+    | '/candidate/jobs'
+    | '/candidate/nearby-jobs'
+    | '/candidate/notifications'
+    | '/candidate/profile'
+    | '/candidate/resume'
+    | '/candidate/saved-jobs'
+    | '/candidate/login'
+    | '/candidate/register'
+    | '/company/applications'
+    | '/company/candidate-details'
+    | '/company/candidates'
+    | '/company/invitations'
+    | '/company/jobs'
+    | '/company/notifications'
+    | '/company/post-job'
+    | '/company/profile'
+    | '/company/shortlisted'
+    | '/company/login'
+    | '/company/register'
+    | '/admin'
+    | '/candidate'
+    | '/company'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/candidate'
+    | '/company'
+    | '/how-it-works'
+    | '/admin/applications'
+    | '/admin/candidates'
+    | '/admin/companies'
+    | '/admin/jobs'
+    | '/admin/reports'
+    | '/candidate/applications'
+    | '/candidate/invitations'
+    | '/candidate/jobs'
+    | '/candidate/nearby-jobs'
+    | '/candidate/notifications'
+    | '/candidate/profile'
+    | '/candidate/resume'
+    | '/candidate/saved-jobs'
+    | '/candidate_/login'
+    | '/candidate_/register'
+    | '/company/applications'
+    | '/company/candidate-details'
+    | '/company/candidates'
+    | '/company/invitations'
+    | '/company/jobs'
+    | '/company/notifications'
+    | '/company/post-job'
+    | '/company/profile'
+    | '/company/shortlisted'
+    | '/company_/login'
+    | '/company_/register'
+    | '/admin/'
+    | '/candidate/'
+    | '/company/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRouteWithChildren
+  CandidateRoute: typeof CandidateRouteWithChildren
+  CompanyRoute: typeof CompanyRouteWithChildren
+  HowItWorksRoute: typeof HowItWorksRoute
+  CandidateLoginRoute: typeof CandidateLoginRoute
+  CandidateRegisterRoute: typeof CandidateRegisterRoute
+  CompanyLoginRoute: typeof CompanyLoginRoute
+  CompanyRegisterRoute: typeof CompanyRegisterRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +463,335 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/candidate': {
+      id: '/candidate'
+      path: '/candidate'
+      fullPath: '/candidate'
+      preLoaderRoute: typeof CandidateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company': {
+      id: '/company'
+      path: '/company'
+      fullPath: '/company'
+      preLoaderRoute: typeof CompanyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/applications': {
+      id: '/admin/applications'
+      path: '/applications'
+      fullPath: '/admin/applications'
+      preLoaderRoute: typeof AdminApplicationsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/candidates': {
+      id: '/admin/candidates'
+      path: '/candidates'
+      fullPath: '/admin/candidates'
+      preLoaderRoute: typeof AdminCandidatesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/companies': {
+      id: '/admin/companies'
+      path: '/companies'
+      fullPath: '/admin/companies'
+      preLoaderRoute: typeof AdminCompaniesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/jobs': {
+      id: '/admin/jobs'
+      path: '/jobs'
+      fullPath: '/admin/jobs'
+      preLoaderRoute: typeof AdminJobsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/candidate/': {
+      id: '/candidate/'
+      path: '/'
+      fullPath: '/candidate/'
+      preLoaderRoute: typeof CandidateIndexRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/applications': {
+      id: '/candidate/applications'
+      path: '/applications'
+      fullPath: '/candidate/applications'
+      preLoaderRoute: typeof CandidateApplicationsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/invitations': {
+      id: '/candidate/invitations'
+      path: '/invitations'
+      fullPath: '/candidate/invitations'
+      preLoaderRoute: typeof CandidateInvitationsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/jobs': {
+      id: '/candidate/jobs'
+      path: '/jobs'
+      fullPath: '/candidate/jobs'
+      preLoaderRoute: typeof CandidateJobsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/nearby-jobs': {
+      id: '/candidate/nearby-jobs'
+      path: '/nearby-jobs'
+      fullPath: '/candidate/nearby-jobs'
+      preLoaderRoute: typeof CandidateNearbyJobsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/notifications': {
+      id: '/candidate/notifications'
+      path: '/notifications'
+      fullPath: '/candidate/notifications'
+      preLoaderRoute: typeof CandidateNotificationsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/profile': {
+      id: '/candidate/profile'
+      path: '/profile'
+      fullPath: '/candidate/profile'
+      preLoaderRoute: typeof CandidateProfileRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/resume': {
+      id: '/candidate/resume'
+      path: '/resume'
+      fullPath: '/candidate/resume'
+      preLoaderRoute: typeof CandidateResumeRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate/saved-jobs': {
+      id: '/candidate/saved-jobs'
+      path: '/saved-jobs'
+      fullPath: '/candidate/saved-jobs'
+      preLoaderRoute: typeof CandidateSavedJobsRouteImport
+      parentRoute: typeof CandidateRoute
+    }
+    '/candidate_/login': {
+      id: '/candidate_/login'
+      path: '/candidate/login'
+      fullPath: '/candidate/login'
+      preLoaderRoute: typeof CandidateLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/candidate_/register': {
+      id: '/candidate_/register'
+      path: '/candidate/register'
+      fullPath: '/candidate/register'
+      preLoaderRoute: typeof CandidateRegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company/': {
+      id: '/company/'
+      path: '/'
+      fullPath: '/company/'
+      preLoaderRoute: typeof CompanyIndexRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/applications': {
+      id: '/company/applications'
+      path: '/applications'
+      fullPath: '/company/applications'
+      preLoaderRoute: typeof CompanyApplicationsRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/candidate-details': {
+      id: '/company/candidate-details'
+      path: '/candidate-details'
+      fullPath: '/company/candidate-details'
+      preLoaderRoute: typeof CompanyCandidateDetailsRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/candidates': {
+      id: '/company/candidates'
+      path: '/candidates'
+      fullPath: '/company/candidates'
+      preLoaderRoute: typeof CompanyCandidatesRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/invitations': {
+      id: '/company/invitations'
+      path: '/invitations'
+      fullPath: '/company/invitations'
+      preLoaderRoute: typeof CompanyInvitationsRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/jobs': {
+      id: '/company/jobs'
+      path: '/jobs'
+      fullPath: '/company/jobs'
+      preLoaderRoute: typeof CompanyJobsRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/notifications': {
+      id: '/company/notifications'
+      path: '/notifications'
+      fullPath: '/company/notifications'
+      preLoaderRoute: typeof CompanyNotificationsRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/post-job': {
+      id: '/company/post-job'
+      path: '/post-job'
+      fullPath: '/company/post-job'
+      preLoaderRoute: typeof CompanyPostJobRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/profile': {
+      id: '/company/profile'
+      path: '/profile'
+      fullPath: '/company/profile'
+      preLoaderRoute: typeof CompanyProfileRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company/shortlisted': {
+      id: '/company/shortlisted'
+      path: '/shortlisted'
+      fullPath: '/company/shortlisted'
+      preLoaderRoute: typeof CompanyShortlistedRouteImport
+      parentRoute: typeof CompanyRoute
+    }
+    '/company_/login': {
+      id: '/company_/login'
+      path: '/company/login'
+      fullPath: '/company/login'
+      preLoaderRoute: typeof CompanyLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company_/register': {
+      id: '/company_/register'
+      path: '/company/register'
+      fullPath: '/company/register'
+      preLoaderRoute: typeof CompanyRegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface AdminRouteChildren {
+  AdminApplicationsRoute: typeof AdminApplicationsRoute
+  AdminCandidatesRoute: typeof AdminCandidatesRoute
+  AdminCompaniesRoute: typeof AdminCompaniesRoute
+  AdminJobsRoute: typeof AdminJobsRoute
+  AdminReportsRoute: typeof AdminReportsRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+}
+
+const AdminRouteChildren: AdminRouteChildren = {
+  AdminApplicationsRoute: AdminApplicationsRoute,
+  AdminCandidatesRoute: AdminCandidatesRoute,
+  AdminCompaniesRoute: AdminCompaniesRoute,
+  AdminJobsRoute: AdminJobsRoute,
+  AdminReportsRoute: AdminReportsRoute,
+  AdminIndexRoute: AdminIndexRoute,
+}
+
+const AdminRouteWithChildren = AdminRoute._addFileChildren(AdminRouteChildren)
+
+interface CandidateRouteChildren {
+  CandidateApplicationsRoute: typeof CandidateApplicationsRoute
+  CandidateInvitationsRoute: typeof CandidateInvitationsRoute
+  CandidateJobsRoute: typeof CandidateJobsRoute
+  CandidateNearbyJobsRoute: typeof CandidateNearbyJobsRoute
+  CandidateNotificationsRoute: typeof CandidateNotificationsRoute
+  CandidateProfileRoute: typeof CandidateProfileRoute
+  CandidateResumeRoute: typeof CandidateResumeRoute
+  CandidateSavedJobsRoute: typeof CandidateSavedJobsRoute
+  CandidateIndexRoute: typeof CandidateIndexRoute
+}
+
+const CandidateRouteChildren: CandidateRouteChildren = {
+  CandidateApplicationsRoute: CandidateApplicationsRoute,
+  CandidateInvitationsRoute: CandidateInvitationsRoute,
+  CandidateJobsRoute: CandidateJobsRoute,
+  CandidateNearbyJobsRoute: CandidateNearbyJobsRoute,
+  CandidateNotificationsRoute: CandidateNotificationsRoute,
+  CandidateProfileRoute: CandidateProfileRoute,
+  CandidateResumeRoute: CandidateResumeRoute,
+  CandidateSavedJobsRoute: CandidateSavedJobsRoute,
+  CandidateIndexRoute: CandidateIndexRoute,
+}
+
+const CandidateRouteWithChildren = CandidateRoute._addFileChildren(
+  CandidateRouteChildren,
+)
+
+interface CompanyRouteChildren {
+  CompanyApplicationsRoute: typeof CompanyApplicationsRoute
+  CompanyCandidateDetailsRoute: typeof CompanyCandidateDetailsRoute
+  CompanyCandidatesRoute: typeof CompanyCandidatesRoute
+  CompanyInvitationsRoute: typeof CompanyInvitationsRoute
+  CompanyJobsRoute: typeof CompanyJobsRoute
+  CompanyNotificationsRoute: typeof CompanyNotificationsRoute
+  CompanyPostJobRoute: typeof CompanyPostJobRoute
+  CompanyProfileRoute: typeof CompanyProfileRoute
+  CompanyShortlistedRoute: typeof CompanyShortlistedRoute
+  CompanyIndexRoute: typeof CompanyIndexRoute
+}
+
+const CompanyRouteChildren: CompanyRouteChildren = {
+  CompanyApplicationsRoute: CompanyApplicationsRoute,
+  CompanyCandidateDetailsRoute: CompanyCandidateDetailsRoute,
+  CompanyCandidatesRoute: CompanyCandidatesRoute,
+  CompanyInvitationsRoute: CompanyInvitationsRoute,
+  CompanyJobsRoute: CompanyJobsRoute,
+  CompanyNotificationsRoute: CompanyNotificationsRoute,
+  CompanyPostJobRoute: CompanyPostJobRoute,
+  CompanyProfileRoute: CompanyProfileRoute,
+  CompanyShortlistedRoute: CompanyShortlistedRoute,
+  CompanyIndexRoute: CompanyIndexRoute,
+}
+
+const CompanyRouteWithChildren =
+  CompanyRoute._addFileChildren(CompanyRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AdminRoute: AdminRouteWithChildren,
+  CandidateRoute: CandidateRouteWithChildren,
+  CompanyRoute: CompanyRouteWithChildren,
+  HowItWorksRoute: HowItWorksRoute,
+  CandidateLoginRoute: CandidateLoginRoute,
+  CandidateRegisterRoute: CandidateRegisterRoute,
+  CompanyLoginRoute: CompanyLoginRoute,
+  CompanyRegisterRoute: CompanyRegisterRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -14,4 +14,15 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+  it.each([
+    ["/candidate", "/candidate/"],
+    ["/company", "/company/"],
+    ["/admin", "/admin/"],
+    ["/candidate/register", "/candidate_/register"],
+    ["/company/login", "/company_/login"],
+    ["/candidate/jobs", "/candidate/jobs"],
+  ])("matches the requested workspace page %s", (path, routeId) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes(path).at(-1)?.routeId).toBe(routeId);
+  });
 });

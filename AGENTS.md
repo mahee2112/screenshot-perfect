@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Keep TanStack Router file-based routes and parent Outlet layouts; this platform requires its existing framework bootstrap.
+- Place shared public and role-specific UI in src/components/c2c, with thin individual page routes; this keeps navigation consistent across workspaces.
+- Route REST communication through src/lib/api and VITE_API_BASE_URL; endpoint paths and session handling must be confirmed against the external API before enabling account operations.
+- Dashboard layouts are explicitly unsigned previews until authentication is connected; never treat the role switcher as an authorization mechanism.
